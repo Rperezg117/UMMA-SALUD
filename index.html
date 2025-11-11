@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UMMA Salud</title>
+
+    <!-- Color del navegador (móvil y desktop) -->
+    <meta name="theme-color" content="#0B1F3B" />
+
+    <!-- Favicon opcional -->
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+
+    <!-- Fuente o lo que necesites global -->
+    <style>
+      html, body, #app {
+        height: 100%;
+        width: 100%;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        background-color: #0B1F3B; /* azul oscuro del tema */
+        font-family: 'Roboto', sans-serif;
+      }
+
+      /* Asegura que Vuetify ocupe todo el espacio */
+      .v-application, .v-application__wrap {
+        min-height: 100vh;
+        width: 100vw;
+      }
+
+      /* Contenedores full width */
+      .v-container {
+        max-width: 100% !important;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
